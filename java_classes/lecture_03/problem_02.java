@@ -10,12 +10,13 @@ public class problem_02 {
 
     if(a==b){
         System.out.println("equal");
-    }else{
-        if(a>b){
+    }
+    else if(a>b){
             System.out.println("a is greater than b");
-        }else{
+        }
+        else{
             System.out.print("b is greater than a");
         }
     }
 }
-}
+
