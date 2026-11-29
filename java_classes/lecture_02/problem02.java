@@ -1,4 +1,4 @@
-package java_classes.lecture_02;
+package lecture_02;
 public class problem02 {
     public static void main(String[] args){
         //variables
