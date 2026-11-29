@@ -1,4 +1,4 @@
-package java_classes;
+package java_classes.lecture_03;
 import java.util.*;
 
 public class problem_03 {
