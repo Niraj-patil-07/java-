@@ -1,6 +1,6 @@
 
 package lecture_02;
-public class problem_01 {
+public class star {
     public static void main(String[] args) {
         System.out.println("*\n**\n***\n****");
     }

@@ -2,7 +2,7 @@ package lecture_02;
 import java.util.Scanner;
 
 
-public class problem03{
+public class input{
     public static void main(String[] args){
         //input
         Scanner sc = new Scanner(System.in);

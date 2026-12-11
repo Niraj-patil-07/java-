@@ -1,7 +1,7 @@
 package lecture_05;
 import java.util.*;
 
-public class problem_03 {
+public class Half_Pyramid {
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();

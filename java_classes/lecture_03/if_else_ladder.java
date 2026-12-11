@@ -1,7 +1,7 @@
 package lecture_03;
 import java.util.*;
 
-public class problem_03 {
+public class if_else_ladder {
     public static void main(String[]args){
         Scanner sc = new Scanner (System.in);
         int button = sc.nextInt();

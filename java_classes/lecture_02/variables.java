@@ -1,5 +1,5 @@
 package lecture_02;
-public class problem02 {
+public class variables {
     public static void main(String[] args){
         //variables
         int a = 10;

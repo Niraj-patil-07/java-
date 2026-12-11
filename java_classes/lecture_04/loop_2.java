@@ -1,6 +1,6 @@
 package lecture_04;
 
-public class problem_03 {
+public class loop_2 {
     public static void main(String args[]){
         int i = 0 ;
         do {

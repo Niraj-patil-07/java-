@@ -1,7 +1,7 @@
 package lecture_03;
 import java.util.*;
 
-public class problem_04 {
+public class switch_break {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int button = sc.nextInt();

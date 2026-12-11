@@ -1,7 +1,7 @@
 package lecture_03;
 import java.util.*;
 
-public class problem_01{
+public class odd_even{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
         int x = sc.nextInt();

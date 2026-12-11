@@ -1,7 +1,7 @@
 package lecture_05;
 import java.util.*;
 
-public class problem_02 {
+public class hollow_sqaure_pattern {
     public static void main(String args []){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();

@@ -2,7 +2,7 @@ package lecture_03;
 
 import java.util.Scanner;
 
-public class problem_02 {
+public class greater {
     public static void main(String[] args) {
     Scanner sc = new Scanner(System.in);
     int a = sc.nextInt();
